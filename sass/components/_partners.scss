@@ -1,0 +1,11 @@
+.partners {
+  padding-top: 40px;
+  padding-bottom: 24px;
+
+  background-color: $secondary-color;
+}
+.partners__list {
+  display: flex;
+  justify-content: center;
+  gap: 64px;
+}

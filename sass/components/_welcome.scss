@@ -1,0 +1,52 @@
+.welcome {
+  position: relative;
+  padding-top: 100px;
+  padding-bottom: 255px;
+  background-color: $background-color;
+  text-align: center;
+}
+.welcome__title {
+  margin-top: 0;
+  margin-bottom: 32px;
+
+  font-weight: 400;
+  font-size: 55px;
+  line-height: 122%;
+}
+.welcome__desc {
+  margin-bottom: 23px;
+  font-size: 20px;
+  line-height: 140%;
+}
+.welcome__link {
+  color: $secondary-color;
+}
+.welcome__bg-image-1 {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 98px;
+  height: 473px;
+  background-image: url("../images/welcome-left.svg");
+}
+.welcome__bg-image-2 {
+  content: "";
+  position: absolute;
+  bottom: 0;
+  left: 50%;
+  transform: translateX(-50px);
+  width: 350px;
+  height: 254px;
+  background-image: url("../images/welcome-bottom.svg");
+}
+.welcome__bg-image-3 {
+  content: "";
+  position: absolute;
+  top: 0;
+  right: 0;
+  // transform: translateX(30px);
+  width: 169px;
+  height: 557px;
+  background-image: url("../images/welcome-right.svg");
+}

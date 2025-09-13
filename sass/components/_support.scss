@@ -1,0 +1,49 @@
+.support {
+  position: relative;
+  padding: 150px 0;
+  background-color: #f6f3fa;
+  overflow: hidden;
+}
+
+.support__container {
+  display: flex;
+}
+
+.support__image {
+  position: absolute;
+  top: -10px;
+}
+
+.support__inner {
+  margin-left: 50%;
+}
+
+.support__label {
+  margin-top: 0;
+  margin-bottom: 8px;
+
+  font-weight: 700;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: #f7a500;
+}
+
+.support__title {
+  margin-top: 0;
+  margin-bottom: 40px;
+
+  font-weight: 400;
+  font-size: 44px;
+  line-height: 120%;
+}
+
+.suppurt_desc {
+  margin-top: 0;
+  margin-bottom: 32px;
+
+  line-height: 142%;
+}
+
+.support__button {
+  display: inline-block;
+}

@@ -1,0 +1,114 @@
+.nature {
+  position: relative;
+  padding-top: 58px;
+  padding-bottom: 58px;
+
+  text-align: center;
+  background-color: #faf9f6;
+}
+.nature__title {
+  margin-top: 0;
+  margin-bottom: 24px;
+
+  font-weight: 400;
+  font-size: 44px;
+}
+.nature__desc {
+  margin-top: 0;
+  margin-bottom: 76px;
+  margin-left: auto;
+  margin-right: auto;
+  max-width: 455px;
+
+  font-weight: 500;
+  font-size: 13px;
+  line-height: 175%;
+}
+.nature__list {
+  display: flex;
+  justify-content: center;
+  gap: 32px;
+  margin-bottom: 50px;
+}
+
+.card {
+  position: relative;
+  width: 384px;
+  min-height: 485px;
+
+  background-color: #fff;
+  text-align: start;
+
+  &.card-1::before {
+    content: "";
+    display: block;
+    margin-bottom: 35px;
+    width: 100%;
+    height: 238px;
+
+    background-image: url(../images/nature-1.jpg);
+    background-repeat: no-repeat;
+    background-size: cover;
+  }
+  &.card-2::before {
+    content: "";
+    display: block;
+    margin-bottom: 35px;
+    width: 100%;
+    height: 238px;
+
+    background-image: url(../images/nature-2.jpg);
+    background-repeat: no-repeat;
+    background-size: cover;
+  }
+}
+
+.card__inner {
+  padding-left: 36px;
+}
+.card__date {
+  margin-top: 0;
+  margin-bottom: 16px;
+
+  font-size: 15px;
+  color: #f7a500;
+}
+.card__title {
+  margin-top: 0;
+  margin-bottom: 12px;
+
+  font-weight: 400;
+  font-size: 24px;
+}
+.card__desc {
+  margin-top: 0;
+  max-width: 270px;
+
+  font-size: 11px;
+  line-height: 207%;
+}
+.card__link {
+  position: absolute;
+  bottom: 36px;
+  color: $secondary-color;
+}
+.nature__button {
+  display: inline-block;
+}
+.nature__image-1 {
+  position: absolute;
+  top: 50%;
+  left: 0;
+  transform: translateY(-120px);
+  width: 120px;
+  height: 277px;
+  background-image: url("../images/nature-decor-1.svg");
+}
+.nature__image-2 {
+  position: absolute;
+  top: 50%;
+  right: 0;
+  width: 140px;
+  height: 220px;
+  background-image: url("../images/nature-decor-2.svg");
+}

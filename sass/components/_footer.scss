@@ -1,0 +1,66 @@
+.footer {
+  padding-top: 56px;
+  padding-bottom: 32px;
+
+  color: #fff;
+  font-size: 14px;
+  line-height: 130%;
+  background-color: #48156d;
+}
+
+.footer__inner {
+  display: flex;
+  gap: 15px;
+  justify-content: center;
+}
+
+.quick-links {
+  width: 177px;
+}
+
+.footer__label {
+  margin-top: 0;
+  margin-bottom: 16px;
+
+  font-size: 12px;
+  letter-spacing: 0.05em;
+  text-transform: uppercase;
+  color: #c282f0;
+}
+
+.quick-links__item {
+  &:not(:last-child) {
+    margin-bottom: 7px;
+  }
+}
+
+.connect-us {
+  width: 177px;
+}
+
+.connect-us__link {
+  display: inline-block;
+  margin-bottom: 16px;
+}
+
+.address-ny {
+  width: 177px;
+}
+
+.address-la {
+  width: 177px;
+}
+
+.address {
+  font-style: normal;
+}
+
+.social {
+  width: 140px;
+}
+
+.social__list {
+  display: flex;
+  gap: 24px;
+  flex-wrap: wrap;
+}
